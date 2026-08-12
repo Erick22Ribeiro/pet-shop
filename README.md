@@ -1,6 +1,6 @@
 # Sistema Petshop
 
-Sistema para divulgacao de servicos e gerenciamento de agendamentos de um petshop.
+Sistema para divulgacão de serviços e gerenciamento de agendamentos de um petshop.
 
 ## Funcionalidades
 
